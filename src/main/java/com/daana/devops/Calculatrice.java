@@ -1,0 +1,9 @@
+package com.daana.devops;
+
+public class Calculatrice {
+
+    public int additionner(int a, int b) {
+        return a + b;
+    }
+
+}
